@@ -1,5 +1,5 @@
 After loading some data, we want to fetch it! Here are your options to do so
-```java
+```
 each(BiConsumer<String, Object>) : Iterate over all the keys and their values
 
 getRaw(String, Object)          : Get a key's value, if it does not exist, use default, returns an Optional<Object>
