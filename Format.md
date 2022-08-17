@@ -1,5 +1,5 @@
 The format for files is as follows
-```py
+```yml
 # This is a comment
 
 # The empty line above will be ignored
