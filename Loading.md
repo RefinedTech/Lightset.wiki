@@ -1,6 +1,6 @@
 The first course of action is to load the library, you can use the following methods
 
-```java
+```
 load(InputStream) : Loads from an input stream
 load(Path)        : Creates an input stream for that path and loads it
 load(File)        : Creates an input stream for that file and loads it
